@@ -1,5 +1,24 @@
 [
   {
+    "id": "zbrush-digital-sculpting-character-art-hub-reddit-3",
+    "title": "r/unity3d Engine Developers",
+    "platform": "Reddit",
+    "category": "Game Engines",
+    "memberCount": "410,000+ members",
+    "description": "Discussions on Unity engine shaders, C# scripting, physics optimization, URP/HDRP graphics, and multiplatform builds.",
+    "joinUrl": "https://www.reddit.com/r/unity3d/",
+    "tags": [
+      "unity",
+      "csharp",
+      "gamedev",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "zbrush-digital-sculpting-character-art-hub-reddit-2",
     "title": "r/blender 3D Modeling Community",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -36,24 +55,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
-  },
-  {
-    "id": "zbrush-digital-sculpting-character-art-hub-reddit-3",
-    "title": "r/unity3d Engine Developers",
-    "platform": "Reddit",
-    "category": "Game Engines",
-    "memberCount": "410,000+ members",
-    "description": "Discussions on Unity engine shaders, C# scripting, physics optimization, URP/HDRP graphics, and multiplatform builds.",
-    "joinUrl": "https://www.reddit.com/r/unity3d/",
-    "tags": [
-      "unity",
-      "csharp",
-      "gamedev",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "zbrush-digital-sculpting-character-art-hub-reddit-4",
