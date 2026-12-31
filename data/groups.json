@@ -1,5 +1,24 @@
 [
   {
+    "id": "zbrush-digital-sculpting-character-art-hub-telegram-7",
+    "title": "Indie Game Developers Channel",
+    "platform": "Telegram",
+    "category": "Indie Games",
+    "memberCount": "41,000+ members",
+    "description": "Showcases of work-in-progress indie games, marketing playbooks, and Steam launch benchmarks.",
+    "joinUrl": "https://t.me/gamedev_channel",
+    "tags": [
+      "gamedev",
+      "telegram",
+      "indie",
+      "steam"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "zbrush-digital-sculpting-character-art-hub-discord-6",
     "title": "Blender Official Community Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -112,24 +131,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
-  },
-  {
-    "id": "zbrush-digital-sculpting-character-art-hub-telegram-7",
-    "title": "Indie Game Developers Channel",
-    "platform": "Telegram",
-    "category": "Indie Games",
-    "memberCount": "41,000+ members",
-    "description": "Showcases of work-in-progress indie games, marketing playbooks, and Steam launch benchmarks.",
-    "joinUrl": "https://t.me/gamedev_channel",
-    "tags": [
-      "gamedev",
-      "telegram",
-      "indie",
-      "steam"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "zbrush-digital-sculpting-character-art-hub-forum-8",
